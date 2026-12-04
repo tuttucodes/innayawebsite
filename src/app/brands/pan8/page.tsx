@@ -213,8 +213,8 @@ export default function Pan8BrandPage() {
                 <div>
                   <dt className="text-[13px] text-paper/50">Sales desk</dt>
                   <dd className="mt-1.5">
-                    <a href="tel:+919074417293" className="num text-[17px] underline decoration-paper/25 underline-offset-4 hover:decoration-paper">
-                      +91 90744 17293
+                    <a href="tel:+917736741364" className="num text-[17px] underline decoration-paper/25 underline-offset-4 hover:decoration-paper">
+                      +91 77367 41364
                     </a>
                   </dd>
                 </div>

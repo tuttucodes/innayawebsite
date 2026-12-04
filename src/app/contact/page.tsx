@@ -33,7 +33,7 @@ interface Line {
 const LINES: Line[] = [
   { label: "Founders' office", value: SITE.contactEmail, href: `mailto:${SITE.contactEmail}`, note: "Investment, partnerships, press" },
   { label: "PAN8 sales", value: SITE.brandEmail, href: `mailto:${SITE.brandEmail}`, note: "Retail, modern trade, export" },
-  { label: "Sales desk", value: "+91 90744 17293", href: "tel:+919074417293" },
+  { label: "Sales desk", value: "+91 77367 41364", href: "tel:+917736741364" },
   { label: "Careers", value: SITE.hrEmail, href: `mailto:${SITE.hrEmail}` },
 ];
 
