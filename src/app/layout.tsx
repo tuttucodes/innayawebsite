@@ -53,7 +53,6 @@ export const metadata: Metadata = {
     "millet dosa mix",
     "millet protein bar",
     "Indian food tech holding company",
-    "Rahul Babu Innaya",
     "Irfan Habeeb Innaya",
   ],
   authors: [{ name: "Innaya Nutri Foods Pvt Ltd", url: SITE_URL }],

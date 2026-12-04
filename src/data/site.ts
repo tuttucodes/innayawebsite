@@ -384,12 +384,6 @@ export const PRODUCTS: Product[] = PAN8_PRODUCTS.map((p) => {
    ========================================================================= */
 export const TEAM = [
   {
-    name: "Rahul Babu",
-    role: "Managing Director & CEO",
-    focus: "Technology · Supply Chain · Growth",
-    bio: "Oversees system architecture, platform software, and corporate operations.",
-  },
-  {
     name: "Irfan Habeeb",
     role: "Co-founder & Director",
     focus: "Product Design · Manufacturing · Operations",

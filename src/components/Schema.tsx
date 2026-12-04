@@ -61,12 +61,6 @@ export default function Schema() {
     founder: [
       {
         "@type": "Person",
-        name: "Rahul Babu",
-        jobTitle: "Managing Director & CEO",
-        worksFor: { "@id": orgId },
-      },
-      {
-        "@type": "Person",
         name: "Irfan Habeeb",
         jobTitle: "Co-founder & Director",
         worksFor: { "@id": orgId },
@@ -167,7 +161,7 @@ export default function Schema() {
         name: "Who founded Innaya Nutri Foods?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Innaya Nutri Foods was founded in 2024 by Rahul Babu (Managing Director & CEO) and Irfan Habeeb (Co-founder & Director).",
+          text: "Innaya Nutri Foods was founded in 2024. Irfan Habeeb is Co-founder & Director.",
         },
       },
       {

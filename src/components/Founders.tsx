@@ -20,7 +20,7 @@ export default function Founders({ showIntro = true }: FoundersProps) {
           kicker="Leadership"
           title="Built by operators."
           accent="Not by spreadsheets."
-          body="An engineer and a product designer from Kerala, running sourcing, manufacturing and software from the same desk."
+          body="A Kerala team running sourcing, manufacturing and software from the same desk."
         />
       )}
       <ul className="mt-16 grid gap-14 sm:grid-cols-2 md:mt-24 md:gap-8">
